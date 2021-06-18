@@ -4,6 +4,8 @@ This page describes MontyPay iOS SDK GET_TRANS_DETAILS Adapter.
 
 Gets all history of transactions by the order.
 
+![](https://user-images.githubusercontent.com/85153851/122551919-4d65d080-d03e-11eb-8494-b6446c283170.gif)
+
 # **GET_TRANS_DETAILS**
 
 1. The GET_TRANS_DETAILS Adapter operation method based on the cardholder data:
