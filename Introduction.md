@@ -1,0 +1,1 @@
+This page describes the integration process steps and general API information.
