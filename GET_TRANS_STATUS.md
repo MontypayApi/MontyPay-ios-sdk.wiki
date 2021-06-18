@@ -1,0 +1,1 @@
+This page describes MontyPay iOS SDK GET_TRANS_STATUS Adapter.
