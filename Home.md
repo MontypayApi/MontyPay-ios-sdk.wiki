@@ -11,7 +11,7 @@ The Wiki consists of sections:
 
 > Please, read [MontyPay iOS SDK](https://github.com/MontyPayApi/MontyPay-ios-sdk), before reading the Wiki.
 
-![](https://user-images.githubusercontent.com/85153851/122526679-3bc2ff80-d023-11eb-852e-593b7555fa83.png)
+
 
 Website: https://montypay.com
 
