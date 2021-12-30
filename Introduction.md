@@ -72,5 +72,5 @@ Status – actual status of transaction in Payment Platform. Possible statuses a
 
 [Go to Setup](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Setup)
 
-![](https://user-images.githubusercontent.com/85153851/122526679-3bc2ff80-d023-11eb-852e-593b7555fa83.png)
+
 
