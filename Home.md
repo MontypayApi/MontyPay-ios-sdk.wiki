@@ -15,11 +15,11 @@ The Wiki consists of sections:
 
 Website: https://montypay.com
 
-Phone: +31-638-7642-70
+Phone: +961 1 748847
 
 Email: support@montypay.com
 
-Address: MontyPay - Swizerland
+Address: MontyPay - UK
 
 
 © 2021 MontyPay. All rights reserved. 
