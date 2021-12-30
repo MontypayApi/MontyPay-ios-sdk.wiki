@@ -9,7 +9,7 @@ The Wiki consists of sections:
 * [Adapters](https://github.com/MontypayApi/MontyPay-ios-sdk/wiki/Adapters)
 * [Models](https://github.com/MontypayApi/MontyPay-ios-sdk/wiki/Models)
 
-> Please, read [MontyPay iOS SDK](https://github.com/MontyPayApi/MontyPay-ios-sdk), before reading the Wiki.
+Please, read [MontyPay iOS SDK](https://github.com/MontyPayApi/MontyPay-ios-sdk), before reading the Wiki.
 
 
 
