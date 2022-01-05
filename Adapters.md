@@ -31,4 +31,4 @@ This is the list of all possible MontyPay iOS SDK Adapters:
 
 [Go to Models](https://github.com/MontypayApi/MontyPay-ios-sdk/wiki/Models)
 
-![](https://user-images.githubusercontent.com/85153851/122538050-daa12900-d02e-11eb-8fde-1ac24cb05521.png)
+
